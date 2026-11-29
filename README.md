@@ -4,13 +4,14 @@
 
 ## Dataset: canteen_shop_data 
 
-## software required:
-
- google colab
  
 ## AIM:
 
 To implement the Holt-Winters Exponential Smoothing method in Python for time series forecasting by analyzing trend and seasonal patterns in historical data and predicting future values.
+
+## software required:
+
+ google colab
 
 ## ALGORITHM:
 
